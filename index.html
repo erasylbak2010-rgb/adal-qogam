@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Адал қоғам</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#eef3f8;
+}
+
+header{
+background:linear-gradient(135deg,#0a3d62,#1e5f8a);
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.page{
+display:none;
+padding:15px;
+padding-bottom:120px;
+animation:fade 0.3s ease;
+}
+
+.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.card{
+background:white;
+padding:18px;
+margin:15px 0;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-around;
+padding:10px 0;
+box-shadow:0 -3px 10px rgba(0,0,0,0.1);
+}
+
+.bottom-nav button{
+border:none;
+background:none;
+font-weight:bold;
+font-size:13px;
+color:#0a3d62;
+}
+
+.quiz-btn{
+padding:10px;
+margin:5px;
+border:none;
+border-radius:10px;
+background:#1e5f8a;
+color:white;
+font-size:15px;
+}
+
+.certificate{
+background:white;
+padding:25px;
+margin-top:20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Адал қоғам</h2>
+</header>
+
+<!-- 1 ВКЛАДКА -->
+<div id="home" class="page active">
+<h3>Басты бөлім</h3>
+
+<div class="card">
+<h4>Біздің миссиямыз</h4>
+<p>
+Адал қоғам — қауіпсіз, саналы және жауапты қоғам қалыптастыруға арналған білім беру жобасы. 
+Біз адамдарды алаяқтықтан, буллингтен және интернет қауіптерінен қорғауды үйретеміз.
+Мақсатымыз — әр адам саналы шешім қабылдап, өз қауіпсіздігін сақтай алатын деңгейге жету.
+</p>
+</div>
+
+<div class="card">
+<h4>Неге бұл маңызды?</h4>
+<p>
+Қазіргі заманда интернет алаяқтары мен киберқауіптер көбейді.
+Көптеген адамдар SMS кодтарын беріп, жеке деректерін жариялап, қаржылық және психологиялық зиян көреді.
+Сондықтан қауіпсіздік туралы білім — ең күшті қорғаныс құралы.
+</p>
+</div>
+
+<div class="card">
+<h4>Қауіпсіздік мәдениеті</h4>
+<p>
+Қауіпсіздік мәдениеті — бұл сақ болу, тексеру және асығыс шешім қабылдамау.
+Әрбір күмәнді жағдайды талдап, сенімді ақпарат көздерін пайдалану маңызды.
+</p>
+</div>
+
+<div class="card">
+<h4>Қоғамдық жауапкершілік</h4>
+<p>
+Әр адам тек өзін ғана емес, жақындарын да қорғауы керек.
+Балалар мен жасөспірімдерге интернет қауіпсіздігі туралы үйрету — ата-аналардың міндеті.
+</p>
+</div>
+</div>
+
+<!-- 2 ВКЛАДКА -->
+<div id="fraud" class="page">
+<h3>Алаяқтық</h3>
+
+<div class="card">
+<h4>Банк атынан қоңырау</h4>
+<p>
+Алаяқтар өздерін банк қызметкері ретінде таныстырып, SMS код немесе карта деректерін сұрайды.
+Есіңізде болсын: банк ешқашан құпия кодты сұрамайды.
+Күмәнді жағдайда ресми банк нөміріне өзіңіз қоңырау шалыңыз.
+</p>
+</div>
+
+<div class="card">
+<h4>Жалған инвестициялар</h4>
+<p>
+Әлеуметтік желілерде “100% кепілдік табыс” деген жарнамалар жиі кездеседі.
+Бұл — алаяқтықтың кең тараған түрі.
+Ақша салмас бұрын компанияны тексеріңіз.
+</p>
+</div>
+
+<div class="card">
+<h4>Фишинг және жалған сайттар</h4>
+<p>
+Фишинг — бұл жалған сайт арқылы сіздің логин мен құпиясөзді алу әрекеті.
+Сайт мекенжайын мұқият тексеріңіз және тек ресми көздерді пайдаланыңыз.
+</p>
+</div>
+
+<div class="card">
+<h4>Қалай қорғануға болады?</h4>
+<p>
+Екі факторлы қорғауды қосыңыз.
+Құпиясөзді ешкімге бермеңіз.
+Күмәнді сілтемелерді ашпаңыз.
+Жеке деректерді жарияламаңыз.
+</p>
+</div>
+</div>
+
+<!-- 3 ВКЛАДКА -->
+<div id="bullying" class="page">
+<h3>Буллинг және кибербуллинг</h3>
+
+<div class="card">
+<h4>Буллинг деген не?</h4>
+<p>
+Буллинг — бұл бір адамды жүйелі түрде қорлау, мазақ ету немесе қысым көрсету.
+Бұл мектепте, жұмыста немесе қоғамда болуы мүмкін.
+Буллинг адамның өзіне деген сенімін төмендетеді.
+</p>
+</div>
+
+<div class="card">
+<h4>Кибербуллинг</h4>
+<p>
+Кибербуллинг — интернет арқылы қорлау.
+Әлеуметтік желілерде жағымсыз пікірлер жазу немесе қорқыту хабарламаларын жіберу соған жатады.
+</p>
+</div>
+
+<div class="card">
+<h4>Қалай әрекет ету керек?</h4>
+<p>
+Қорлаушыға жауап бермеңіз.
+Дәлел ретінде скриншот сақтаңыз.
+Сенімді адамға немесе мұғалімге хабарласыңыз.
+</p>
+</div>
+
+<div class="card">
+<h4>Психологиялық қолдау</h4>
+<p>
+Буллинг психологиялық жарақат қалдыруы мүмкін.
+Қажет болса психолог көмегіне жүгініңіз.
+Сіз жалғыз емессіз.
+</p>
+</div>
+</div>
+
+<!-- 4 ВКЛАДКА -->
+<div id="faq" class="page">
+<h3>Сұрақтар мен жауаптар</h3>
+
+<div class="card">
+<h4>Банк неге код сұрамайды?</h4>
+<p>
+SMS код — бұл сіздің жеке қауіпсіздік кілтіңіз.
+Оны басқа адамға беру — ақшаңызды жоғалту қаупі.
+</p>
+</div>
+
+<div class="card">
+<h4>Интернетте қорлау болса не істеу керек?</h4>
+<p>
+Скриншот жасап сақтаңыз.
+Сенімді адамға хабарлаңыз.
+Қажет болса құқық қорғау органдарына жүгініңіз.
+</p>
+</div>
+
+<div class="card">
+<h4>Алаяқты қалай тануға болады?</h4>
+<p>
+Олар асықтырады, қорқытады немесе тым жақсы ұсыныс жасайды.
+Көп жағдайда грамматикалық қателері болады.
+</p>
+</div>
+
+<div class="card">
+<h4>Қауіпсіз болу үшін не істеу керек?</h4>
+<p>
+Күшті құпиясөз қолданыңыз.
+Жеке деректерді қорғаңыз.
+Күмәнді жағдайларда тексеріңіз.
+</p>
+</div>
+</div>
+
+<!-- ВИКТОРИНА -->
+<div id="game" class="page">
+<h3>Қауіпсіздік викторинасы</h3>
+
+<div class="card">
+<p id="question"></p>
+
+<button class="quiz-btn" onclick="checkAnswer(true)">Алаяқ</button>
+<button class="quiz-btn" onclick="checkAnswer(false)">Шын</button>
+
+<p id="result"></p>
+<p id="score"></p>
+
+<button class="quiz-btn" onclick="restartGame()">Қайта бастау</button>
+</div>
+
+<div id="certificateBox"></div>
+</div>
+
+<!-- МЕНЮ -->
+<div class="bottom-nav">
+<button onclick="showPage('home')">🏠</button>
+<button onclick="showPage('fraud')">⚠</button>
+<button onclick="showPage('bullying')">🚫</button>
+<button onclick="showPage('faq')">❓</button>
+<button onclick="showPage('game')">🎮</button>
+</div>
+
+<script>
+
+function showPage(page){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(page).classList.add('active');
+}
+
+let questions=[
+{q:"Сіз ұтыс жеңдіңіз, картаңызды жіберіңіз.",a:true},
+{q:"Банк SMS код сұрайды.",a:true},
+{q:"Досыңыз қоңырау шалды.",a:false},
+{q:"Instagram 300% пайда уәде етеді.",a:true},
+{q:"Фишинг қауіпсіз.",a:true},
+{q:"Екі факторлы қорғау пайдалы.",a:false},
+{q:"Бейтаныс адам ақша сұрады.",a:true},
+{q:"Буллинг зиянсыз.",a:true},
+{q:"Скриншот сақтау маңызды.",a:false},
+{q:"Құпиясөзді бөлісуге болады.",a:true},
+{q:"Жалған лотерея қауіпсіз.",a:true},
+{q:"HTTPS сенімді белгі.",a:false},
+{q:"Кибербуллинг — интернет қорлау.",a:false},
+{q:"Банк код сұрамайды.",a:false},
+{q:"WhatsApp ақша сұрау күмәнді.",a:true},
+{q:"Антивирус қажет емес.",a:true},
+{q:"Жеке дерек жариялау қауіпті.",a:true},
+{q:"102 — полиция.",a:false},
+{q:"Күмәнді сілтеме ашу дұрыс.",a:true},
+{q:"Қауіпсіздік үшін білім керек.",a:false}
+];
+
+let current=0;
+let score=0;
+
+function loadQuestion(){
+document.getElementById("certificateBox").innerHTML="";
+document.getElementById("question").innerText=questions[current].q;
+document.getElementById("score").innerText="Ұпай: "+score+" / 20";
+document.getElementById("result").innerText="";
+}
+
+function checkAnswer(answer){
+if(answer===questions[current].a){
+score++;
+document.getElementById("result").innerText="✅ Дұрыс!";
+}else{
+document.getElementById("result").innerText="❌ Қате!";
+}
+current++;
+if(current<questions.length){
+setTimeout(loadQuestion,800);
+}else{
+showCertificate();
+}
+}
+
+function showCertificate(){
+let message="";
+if(score>=17){
+message="🏆 Керемет! Сен қауіпсіздік ережелерін жақсы меңгердің!";
+}else if(score>=10){
+message="👍 Жақсы нәтиже! Бірақ тағы қайталап шыққаның дұрыс.";
+}else{
+message="📘 Қайта қарап шық. Білім — қауіпсіздік негізі.";
+}
+
+document.getElementById("question").innerText="Викторина аяқталды!";
+document.getElementById("certificateBox").innerHTML=
+"<div class='certificate'><h3>🎉 Сертификат</h3><p>"+message+"</p><p><strong>Сіздің нәтижеңіз: "+score+" / 20</strong></p><p>Адал қоғам жобасын аяқтағаныңыз үшін рақмет!</p></div>";
+}
+
+function restartGame(){
+current=0;
+score=0;
+loadQuestion();
+}
+
+loadQuestion();
+
+</script>
+
+</body>
+</html>
